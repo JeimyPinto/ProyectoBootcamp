@@ -16,13 +16,49 @@ Este proyecto analiza la brecha digital entre instituciones educativas urbanas y
 
 ```
 ProyectoBootcamp/
-├── index.py                           # Script principal de limpieza de datos del Programa Conexión Total
-├── limpieza_instituciones.py          # Script de limpieza de datos de instituciones educativas
-├── instituciones_raw.csv              # Dataset original de instituciones educativas
-├── instituciones.xlsx                 # Archivo Excel con datos de instituciones
-├── Programa_conexión_total_del_Departamento_de_Caldas_20250901.csv  # Dataset principal
+├── 📂 src/                            # Código fuente organizado
+│   ├── 📂 data_processing/            # Scripts de procesamiento de datos
+│   │   ├── clean_conexion_total.py    # Limpieza datos Conexión Total
+│   │   └── clean_instituciones.py     # Limpieza datos instituciones
+│   └── 📂 utils/                      # Utilidades y funciones auxiliares
+│       └── data_utils.py              # Funciones de utilidad para datos
+├── 📂 data/                           # Datos del proyecto organizados
+│   ├── 📂 raw/                        # Datos originales sin procesar
+│   │   ├── instituciones_raw.csv      # Directorio institucional original
+│   │   └── Programa_conexión_total_del_Departamento_de_Caldas_20250901.csv
+│   └── 📂 processed/                  # Datos procesados y limpios
+│       ├── conexion_total_limpio.csv  # Dataset principal limpio
+│       └── instituciones_limpio.csv   # Dataset instituciones limpio
+├── 📂 docs/                           # Documentación adicional
+├── 📂 assets/                         # Recursos para la presentación
+│   ├── 📂 css/                        # Estilos personalizados
+│   ├── 📂 js/                         # JavaScript personalizado
+│   └── 📂 images/                     # Imágenes y capturas
+├── index.html                         # 🎯 Presentación interactiva (GitHub Pages)
+├── requirements.txt                   # � Dependencias de Python
 └── README.md                          # Documentación del proyecto
 ```
+
+## 🎯 Presentación Interactiva
+
+Este proyecto incluye una **presentación web interactiva** desarrollada con Reveal.js que muestra los resultados del análisis de forma visual y atractiva.
+
+### 🌐 Ver Online
+👉 **[Presentación en GitHub Pages](https://jeimypinto.github.io/ProyectoBootcamp/)**
+
+### ✨ Características de la Presentación
+- **🎨 Diseño responsivo** y profesional
+- **📊 Métricas interactivas** con efectos visuales
+- **🖼️ Imágenes ampliables** del dashboard
+- **⌨️ Navegación avanzada** con atajos de teclado
+- **📱 Compatible con móviles** y tablets
+
+### 🎮 Controles
+- `→` `↓` `Espacio`: Siguiente slide
+- `←` `↑`: Slide anterior  
+- `ESC`: Vista general
+- `F`: Pantalla completa
+- `H`: Ayuda de teclado
 
 ## 🛠️ Scripts y Funcionalidades
 
@@ -46,18 +82,33 @@ ProyectoBootcamp/
 - `MATRICULA`
 - `ANCHO DE BANDA /MB`
 
-### 2. `limpieza_instituciones.py` - Procesamiento de Directorio de Instituciones
+### 2. `src/data_processing/clean_instituciones.py` - Procesamiento de Directorio de Instituciones
 
 **Propósito**: Limpia y normaliza el directorio oficial de instituciones educativas de Caldas.
 
 **Pasos de limpieza implementados**:
-1. **Extracción desde fuente oficial** - Carga datos del directorio de instituciones
-2. **Definición de encabezados** - Establece estructura correcta de columnas
-3. **Eliminación de columnas administrativas** - Remueve datos de contacto innecesarios
-4. **Completado de valores faltantes** - Imputa valores vacíos en columna ZONA
-5. **Normalización de valores múltiples** - Separa registros con clasificación "URBANA-RURAL"
-6. **Depuración de nombres** - Estandariza nombres de instituciones
-7. **Renombrado de columnas** - Mejora claridad de variables
+1. **Carga de datos** - Importa archivo desde `data/raw/`
+2. **Eliminación de columnas administrativas** - Remueve datos de contacto innecesarios
+3. **Separación de zonas múltiples** - Procesa registros con clasificación "URBANA-RURAL"
+4. **Imputación de valores faltantes** - Completa valores vacíos en columna ZONA
+5. **Estandarización de nombres** - Normaliza nombres de instituciones
+6. **Renombrado de columnas** - Mejora claridad de variables
+
+## 🛠️ Instalación y Configuración
+
+### Requisitos
+- Python 3.8+
+- Dependencias listadas en `requirements.txt`
+
+### Pasos de instalación
+```bash
+# 1. Clonar el repositorio
+git clone https://github.com/jeimypinto/ProyectoBootcamp.git
+cd ProyectoBootcamp
+
+# 2. Instalar dependencias
+pip install -r requirements.txt
+```
 
 ## 📊 Fuentes de Datos
 
@@ -86,19 +137,28 @@ pip install pandas numpy openpyxl
 
 ### Ejecutar limpieza del Programa Conexión Total:
 ```bash
-python index.py
+python src/data_processing/clean_conexion_total.py
 ```
 
 ### Ejecutar limpieza de instituciones educativas:
 ```bash
-python limpieza_instituciones.py
+python src/data_processing/clean_instituciones.py
 ```
 
-## 📈 Resultados Esperados
+### Ver presentación localmente:
+1. Abrir `index.html` en un navegador web
+2. O visitar: https://jeimypinto.github.io/ProyectoBootcamp/
 
-- **Dataset limpio del Programa Conexión Total**: Datos preparados para análisis de costos y conectividad
-- **Dataset estandarizado de instituciones**: Información normalizada de colegios urbanos y rurales
-- **Archivos de salida**: CSVs listos para análisis comparativo y visualización
+## 📈 Resultados
+
+### Archivos generados:
+- `data/processed/conexion_total_limpio.csv` - Dataset principal procesado
+- `data/processed/instituciones_limpio.csv` - Directorio institucional normalizado
+
+### Funcionalidades disponibles:
+- **Funciones de utilidad reutilizables** en `src/utils/data_utils.py`
+- **Scripts modulares** para procesamiento específico de datos
+- **Estructura organizada** para facilitar mantenimiento y expansión
 
 ## 📋 Metodología de Limpieza
 

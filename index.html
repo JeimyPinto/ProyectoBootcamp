@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brecha digital en Caldas — Presentación</title>
+
+    <!-- Reveal.js CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/solarized.min.css"
+    />
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- Meta tags para SEO y compartir -->
+    <meta
+      name="description"
+      content="Análisis de la brecha digital en instituciones educativas de Caldas - Programa Conexión Total"
+    />
+    <meta name="author" content="Jeimy Pinto, Edisson Zapata, Weimar Tamayo" />
+    <meta
+      property="og:title"
+      content="Brecha Digital en Caldas - Análisis 2023"
+    />
+    <meta
+      property="og:description"
+      content="Presentación del análisis de conectividad educativa en el Departamento de Caldas"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/images/favicon.png" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section class="title-slide">
+          <div class="center">
+            <img
+              src="./assets/images/favicon.png"
+              alt="Logo Talento Tech"
+              class="logo"
+              style="margin-bottom: 2em"
+            />
+          </div>
+          <h1 class="fade-in">
+            Brecha digital en instituciones educativas de Caldas
+          </h1>
+          <h3 class="slide-in-left">Programa Conexión Total — Análisis 2023</h3>
+          <p class="small fade-in">
+            Jeimy Tatiana Pinto Tapia · Edisson Stiven Zapata Zuluaga · Weimar
+            Tamayo García
+          </p>
+          <p class="muted">Talento Tech — Bootcamp Análisis de Datos</p>
+          <div class="badge">Septiembre 2025</div>
+        </section>
+
+        <section>
+          <h2>Resumen ejecutivo</h2>
+          <p>
+            Se analizó la cobertura y calidad de la conectividad escolar en
+            Caldas a partir del dataset oficial del Programa Conexión Total
+            (2023). El proceso incluyó la limpieza y el análisis de datos en
+            Python, complementado con el desarrollo de un dashboard interactivo
+            en Power BI para la visualización de resultados y el apoyo a la toma
+            de decisiones en inclusión digital. De manera paralela, se replicó
+            el trabajo en Microsoft Excel, realizando también la depuración de
+            datos y la construcción de un dashboard comparativo. Esta estrategia
+            busca garantizar que los hallazgos sean accesibles tanto para
+            usuarios con herramientas de análisis avanzadas como para aquellos
+            que solo dispongan de soluciones ofimáticas tradicionales.
+          </p>
+
+          <div class="img-container">
+            <img
+              src="assets/images/resumen-ejecutivo.jpg"
+              alt="Resumen Ejecutivo - Dashboard de Conectividad Escolar en Caldas"
+              class="img-slide"
+            />
+            <p class="img-caption">
+              Dashboard interactivo desarrollado en Power BI para el análisis de
+              la brecha digital
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Objetivos</h2>
+          <ul>
+            <li>
+              <strong>General:</strong> Identificar y analizar la brecha digital
+              urbano–rural en Caldas.
+            </li>
+            <li>
+              <strong>Específicos:</strong>
+              <ul>
+                <li>Explorar y limpiar los datos</li>
+                <li>Comparar los niveles de conectividad y acceso a recursos digitales entre instituciones educativas urbanas y rurales</li>
+                <li>Diseñar un dashboard interactivo</li>
+                <li>
+                  Analizar la inversión económica del Programa Conexión Total y su relación con la cobertura urbano-rural en el Departamento de Caldas.
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Metodología (resumen)</h2>
+          <ol>
+            <li>
+              Obtención de datos desde Datos Abiertos y Directorio I.E. de
+              Caldas.
+            </li>
+            <li>
+              Limpieza y estandarización en Python (repo GitHub disponible).
+            </li>
+            <li>Procesamiento de datos y análisis en Excel y Power BI.</li>
+            <li>Análisis descriptivo y comparativo.</li>
+            <li>
+              Visualización y construcción de dashboards interactivos en Power
+              BI y Excel.
+            </li>
+          </ol>
+
+          <div class="center" style="margin: 2em 0">
+            <h3 class="secondary-color">Tecnologías utilizadas</h3>
+            <div
+              style="
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 2em;
+                margin-top: 1.5em;
+              "
+            >
+              <div>
+                <img
+                  src="assets/images/datos-abiertos-logo.png"
+                  alt="Datos Abiertos Colombia"
+                  class="logo"
+                  style="max-height: 80px"
+                />
+                <p class="small">Datos Abiertos</p>
+              </div>
+              <div>
+                <img
+                  src="assets/images/python-logo.png"
+                  alt="Python"
+                  class="logo"
+                  style="max-height: 80px"
+                />
+                <p class="small">Python</p>
+              </div>
+              <div>
+                <img
+                  src="assets/images/ecxel-logo.png"
+                  alt="Microsoft Excel"
+                  class="logo"
+                  style="max-height: 80px"
+                />
+                <p class="small">Excel</p>
+              </div>
+              <div>
+                <img
+                  src="assets/images/power-bi-logo.png"
+                  alt="Power BI"
+                  class="logo"
+                  style="max-height: 80px"
+                />
+                <p class="small">Power BI</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="note">
+            Enlaces de soporte: Diccionario de datos, Limpieza &amp;
+            Procesamiento, Análisis gráfico (en el repositorio). Dashboards
+            disponibles en Excel y Power BI.
+          </p>
+        </section>
+
+        <section>
+          <h2>Datos y fuentes</h2>
+          <ul>
+            <li>
+              Dataset: Programa Conexión Total — Datos Abiertos (Secretaría de
+              Educación de Caldas).
+            </li>
+            <li>
+              Directorio I.E.: Directorio Instituciones Educativas de Caldas
+              (Secretaría de Educación).
+            </li>
+            <li>
+              Repositorio de código:
+              <a
+                href="https://github.com/JeimyPinto/ProyectoBootcamp"
+                target="_blank"
+                >github.com/JeimyPinto/ProyectoBootcamp</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Limpieza y transformaciones claves</h2>
+          <ul>
+            <li>
+              Eliminación de columnas administrativas no relevantes (contratos,
+              fechas, códigos DANE auxiliares).
+            </li>
+            <li>
+              Estandarización de nombres (eliminación del prefijo "INSTITUCIÓN
+              EDUCATIVA").
+            </li>
+            <li>Conversión de costos y anchos de banda a formato numérico.</li>
+            <li>
+              Imputación de valores faltantes en ZONA (moda: RURAL) y separación
+              de valores mixtos (RURAL-URBANA).
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Dashboard — Capturas y explicación</h2>
+          <div class="img-container">
+            <p class="note">Dashboard interactivo desarrollado en Power BI</p>
+            <img
+              src="./assets/images/dashboard-overview.png"
+              alt="Dashboard overview"
+              class="img-slide"
+            />
+            <p class="img-caption">
+              Vista general del dashboard con métricas principales y
+              visualizaciones comparativas
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Resultados clave</h2>
+          <div class="metrics-grid">
+            <div class="metric-card fade-in">
+              <span class="metric-value" data-metric="cobertura">70</span>
+              <span class="metric-label">% Cobertura del programa</span>
+            </div>
+            <div class="metric-card fade-in">
+              <span class="metric-value" data-metric="instituciones_urbanas"
+                >49.1</span
+              >
+              <span class="metric-label">% I.E. Urbanas conectadas</span>
+            </div>
+            <div class="metric-card fade-in">
+              <span class="metric-value" data-metric="instituciones_rurales"
+                >57.5</span
+              >
+              <span class="metric-label">% I.E. Rurales conectadas</span>
+            </div>
+            <div class="metric-card fade-in">
+              <span class="metric-value">896</span>
+              <span class="metric-label">Millones COP - Costo total</span>
+            </div>
+          </div>
+          <div class="note">
+            <p>
+              <strong>Brecha de calidad:</strong> Ancho de banda promedio -
+              Urbana: <span class="highlight">27.78 Mb</span> vs Rural:
+              <span class="highlight">9.74 Mb</span>
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Conclusiones</h2>
+          <ol>
+            <li>
+              El programa tiene un alcance amplio (70%) pero aún existe un 30%
+              sin cobertura.
+            </li>
+            <li>
+              Se evidencia una brecha funcional: calidad (ancho de banda)
+              inferior en zonas rurales.
+            </li>
+            <li>
+              La distribución de inversión es desigual y podría no ser
+              suficiente para igualar la calidad del servicio.
+            </li>
+            <li>
+              La cobertura no es homogénea entre municipios; se requieren
+              acciones focalizadas.
+            </li>
+          </ol>
+          
+          <div class="img-container">
+            <img src="assets/images/programa-conexion-total.jpg" alt="Análisis del Programa Conexión Total en Caldas" class="img-slide">
+            <p class="img-caption">Visualización integral del análisis de conectividad escolar en el departamento de Caldas</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Recomendaciones</h2>
+          <ul>
+            <li>
+              Priorizar ampliación de cobertura en municipios con baja presencia
+              de I.E. conectadas.
+            </li>
+            <li>
+              Revisar asignación de ancho de banda a sedes rurales para mejorar
+              calidad del servicio.
+            </li>
+            <li>
+              Monitoreo continuo del estado de conexiones y actualización del
+              directorio de sedes.
+            </li>
+            <li>
+              Replicar el análisis en periodos sucesivos para evaluar progresos.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Enlaces y anexos</h2>
+          <ul>
+            <li>
+              <a
+                href="https://docs.google.com/document/d/1srhpfAGaMxYHiXuDcuqUNwJKPY6FCWgn26B2Y4W6tMs/edit?usp=sharing"
+                target="_blank"
+                >Diccionario de Datos – Proyecto Conexión Total</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://docs.google.com/document/d/1FxVlRN0sCM49Z3YruEdPu31-mccHWComJyUYz9JIDyU/edit?usp=sharing"
+                target="_blank"
+                >Limpieza y Procesamiento</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/JeimyPinto/ProyectoBootcamp"
+                target="_blank"
+                >Repositorio GitHub</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <section class="contact-slide">
+          <h2>Contacto</h2>
+          <div class="center">
+            <img
+              src="./assets/images/favicon.png"
+              alt="Logo Talento Tech"
+              class="logo"
+              style="margin-bottom: 1em"
+            />
+            <p><strong>Jeimy Tatiana Pinto Tapia</strong></p>
+            <p class="muted">Email: jeimypintodev@gmail.com</p>
+            <p class="muted">
+              Usuario GitHub:
+              <a href="https://github.com/JeimyPinto" target="_blank"
+                >@JeimyPinto</a
+              >
+            </p>
+            <br />
+            <div class="btn-group">
+              <a
+                href="https://github.com/JeimyPinto/ProyectoBootcamp"
+                target="_blank"
+                class="btn"
+              >
+                Ver Repositorio
+              </a>
+              <a
+                href="#"
+                onclick="exportPresentation()"
+                class="btn btn-secondary"
+              >
+                Exportar PDF
+              </a>
+            </div>
+          </div>
+          <p class="small muted center">
+            Documento generado para presentación del Bootcamp — Septiembre 2025
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <!-- Reveal.js JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+
+    <!-- JavaScript personalizado -->
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

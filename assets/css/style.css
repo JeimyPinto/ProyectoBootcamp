@@ -1,0 +1,396 @@
+/* ===== ESTILOS PERSONALIZADOS PARA LA PRESENTACIÓN ===== */
+
+/* Variables CSS para colores y fuentes */
+:root {
+  --primary-color: #331D2C;    /* Marrón oscuro elegante */
+  --secondary-color: #3F2E3E;  /* Púrpura oscuro sofisticado */
+  --accent-color: #A78295;     /* Rosa empolvado suave */
+  --text-color: #331D2C;       /* Texto principal en marrón oscuro */
+  --light-accent: #EFE1D1;     /* Beige claro para fondos suaves */
+  --muted-color: #666;
+  --light-gray: #f8f9fa;
+  --border-color: #ddd;
+  --shadow-color: rgba(0,0,0,0.08);
+}
+
+/* Reset y configuraciones base */
+* {
+  box-sizing: border-box;
+}
+
+/* Estilos para el contenedor principal */
+.reveal {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+/* Títulos y encabezados */
+.reveal h1, .reveal h2, .reveal h3 {
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: 1em;
+}
+
+.reveal h1 {
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 0.5em;
+}
+
+.reveal h2 {
+  font-size: 2em;
+  border-bottom: 3px solid var(--secondary-color);
+  padding-bottom: 0.5em;
+  margin-bottom: 1em;
+}
+
+.reveal h3 {
+  font-size: 1.5em;
+  color: var(--secondary-color);
+}
+
+/* Párrafos y texto */
+.reveal p {
+  margin-bottom: 1em;
+  text-align: justify;
+}
+
+/* Listas */
+.reveal ul, .reveal ol {
+  margin-left: 1.5em;
+  margin-bottom: 1em;
+}
+
+.reveal li {
+  margin-bottom: 0.5em;
+}
+
+.reveal li strong {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Enlaces */
+.reveal a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--secondary-color);
+  transition: all 0.3s ease;
+}
+
+.reveal a:hover {
+  color: var(--accent-color);
+  border-bottom-color: var(--accent-color);
+  transform: translateY(-1px);
+}
+
+/* ===== CLASES UTILITARIAS ===== */
+
+/* Tamaños de texto */
+.small { 
+  font-size: 0.8em; 
+  line-height: 1.4;
+}
+
+.large {
+  font-size: 1.2em;
+}
+
+.extra-large {
+  font-size: 1.5em;
+}
+
+/* Alineación */
+.center { 
+  text-align: center; 
+}
+
+.left {
+  text-align: left;
+}
+
+.right {
+  text-align: right;
+}
+
+/* Colores */
+.muted { 
+  color: var(--muted-color); 
+  font-style: italic;
+}
+
+.primary-color {
+  color: var(--primary-color);
+}
+
+.secondary-color {
+  color: var(--secondary-color);
+}
+
+.accent-color {
+  color: var(--accent-color);
+}
+
+.light-accent-bg {
+  background-color: var(--light-accent);
+  padding: 1em;
+  border-radius: 8px;
+}
+
+/* Notas y elementos especiales */
+.note { 
+  font-size: 0.85em; 
+  color: #444; 
+  background-color: var(--light-accent);
+  padding: 1em;
+  border-left: 4px solid var(--accent-color);
+  margin: 1em 0;
+  border-radius: 4px;
+}
+
+.highlight {
+  background-color: #fff3cd;
+  padding: 0.2em 0.5em;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.badge {
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 0.3em 0.8em;
+  border-radius: 20px;
+  font-size: 0.8em;
+  font-weight: 600;
+  display: inline-block;
+  margin: 0.2em;
+}
+
+/* ===== ELEMENTOS MULTIMEDIA ===== */
+
+/* Logos */
+.logo { 
+  max-height: 120px; 
+  width: auto;
+  margin: 1em 0;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3));
+}
+
+/* Logo específico para la portada */
+.title-slide .logo {
+  max-height: 100px;
+  margin-bottom: 2em;
+}
+
+/* Logo en el slide de contacto */
+.contact-slide .logo {
+  max-height: 80px;
+  margin-bottom: 1em;
+}
+
+/* Imágenes de slides */
+.img-slide { 
+  max-width: 100%; 
+  height: auto; 
+  border: 2px solid var(--border-color); 
+  box-shadow: 0 4px 12px var(--shadow-color);
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.img-slide:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Contenedores de imágenes */
+.img-container {
+  text-align: center;
+  margin: 2em 0;
+}
+
+.img-caption {
+  font-size: 0.8em;
+  color: var(--muted-color);
+  margin-top: 0.5em;
+  font-style: italic;
+}
+
+/* ===== ELEMENTOS DE DATOS Y ESTADÍSTICAS ===== */
+
+/* Tarjetas de métricas */
+.metric-card {
+  background: linear-gradient(135deg, var(--light-accent) 0%, #f0e6e0 100%);
+  padding: 1.5em;
+  border-radius: 10px;
+  margin: 1em;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(51, 29, 44, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-5px);
+}
+
+.metric-value {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: var(--secondary-color);
+  display: block;
+}
+
+.metric-label {
+  font-size: 0.9em;
+  color: var(--muted-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Grid para métricas */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1em;
+  margin: 2em 0;
+}
+
+/* ===== ELEMENTOS INTERACTIVOS ===== */
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 0.75em 1.5em;
+  background-color: var(--secondary-color);
+  color: white !important;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin: 0.5em;
+}
+
+.btn:hover {
+  background-color: var(--primary-color);
+  color: white !important;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(51, 29, 44, 0.3);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--secondary-color) !important;
+  border: 2px solid var(--secondary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-color);
+  color: white !important;
+  text-decoration: none;
+  border-color: var(--secondary-color);
+}
+
+/* Grupo de botones */
+.btn-group {
+  text-align: center;
+  margin: 2em 0;
+}
+
+.btn-group .btn {
+  margin: 0.5em;
+  min-width: 150px;
+}
+
+/* ===== ANIMACIONES Y TRANSICIONES ===== */
+
+/* Fade in para elementos */
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out forwards;
+  opacity: 1; /* Asegurar que terminen visibles */
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Slide in desde la izquierda */
+.slide-in-left {
+  animation: slideInLeft 0.6s ease-out forwards;
+  opacity: 1; /* Asegurar que terminen visibles */
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ===== ELEMENTOS ESPECÍFICOS DE LA PRESENTACIÓN ===== */
+
+/* Slide de portada */
+.title-slide {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+  padding: 3em;
+  border-radius: 15px;
+}
+
+.title-slide h1, .title-slide h3, .title-slide p {
+  color: white;
+}
+
+/* Slide de contacto */
+.contact-slide {
+  background-color: var(--light-accent);
+  padding: 2em;
+  border-radius: 10px;
+}
+
+/* Código y elementos técnicos */
+.code {
+  font-family: 'Courier New', monospace;
+  background-color: #f4f4f4;
+  padding: 0.2em 0.5em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+  .reveal {
+    font-size: 0.9em;
+  }
+  
+  .reveal h1 {
+    font-size: 2em;
+  }
+  
+  .reveal h2 {
+    font-size: 1.5em;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .metric-card {
+    margin: 0.5em 0;
+  }
+}
