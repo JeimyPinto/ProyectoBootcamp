@@ -362,6 +362,75 @@
   border-radius: 10px;
 }
 
+/* Tarjetas de contacto */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2em;
+  margin: 2em 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-card {
+  background: linear-gradient(135deg, #ffffff 0%, var(--light-accent) 100%);
+  border: 2px solid var(--accent-color);
+  border-radius: 15px;
+  padding: 2em;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(51, 29, 44, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(51, 29, 44, 0.2);
+  border-color: var(--secondary-color);
+}
+
+.contact-name {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 0.5em;
+}
+
+.contact-email {
+  color: var(--secondary-color);
+  font-weight: 500;
+  margin-bottom: 0.8em;
+}
+
+.contact-github {
+  color: var(--accent-color);
+  text-decoration: none;
+  padding: 0.5em 1em;
+  border: 1px solid var(--accent-color);
+  border-radius: 25px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.contact-github:hover {
+  background-color: var(--accent-color);
+  color: white;
+  transform: scale(1.05);
+}
+
 /* Código y elementos técnicos */
 .code {
   font-family: 'Courier New', monospace;
@@ -369,6 +438,20 @@
   padding: 0.2em 0.5em;
   border-radius: 3px;
   font-size: 0.9em;
+}
+
+/* Dashboard iframe */
+.dashboard-iframe {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(51, 29, 44, 0.15);
+  transition: transform 0.3s ease;
+  max-width: 100%;
+  height: auto;
+}
+
+.dashboard-iframe:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(51, 29, 44, 0.25);
 }
 
 /* ===== RESPONSIVE DESIGN ===== */
@@ -392,5 +475,27 @@
   
   .metric-card {
     margin: 0.5em 0;
+  }
+  
+  /* Dashboard responsivo */
+  iframe[title="DB Final Proyecto"] {
+    width: 100% !important;
+    height: 300px !important;
+    max-width: 500px;
+  }
+  
+  /* Contactos responsivos */
+  .contact-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5em;
+    margin: 1.5em 0;
+  }
+  
+  .contact-card {
+    padding: 1.5em;
+  }
+  
+  .contact-name {
+    font-size: 1.2em;
   }
 }
